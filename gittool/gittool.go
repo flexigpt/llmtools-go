@@ -20,8 +20,8 @@ const (
 const (
 	defaultContextLines = 3
 	defaultDiffMaxBytes = 1024 * 1024
-	hardDiffMaxBytes    = 2 * 1024 * 1024
-	hardBlobReadBytes   = 4 * 1024 * 1024
+	hardDiffMaxBytes    = 16 * 1024 * 1024
+	hardBlobReadBytes   = 1 * 1024 * 1024 * 1024
 
 	defaultLogMaxCount = 10
 	hardLogMaxCount    = 100

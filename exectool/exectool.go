@@ -24,10 +24,10 @@ const (
 
 	minExecutionOutputBytes        = 1024
 	defaultExecutionMaxOutputBytes = 256 * 1024
-	hardExecutionMaxOutputBytes    = 4 * 1024 * 1024
+	hardExecutionMaxOutputBytes    = 16 * 1024 * 1024
 
-	defaultExecutionMaxCommands = 64
-	hardExecutionMaxCommands    = 128
+	defaultExecutionMaxCommands = 128
+	hardExecutionMaxCommands    = 1024
 
 	defaultExecutionMaxCommandLength = 64 * 1024
 	hardExecutionMaxCommandLength    = 64 * 1024

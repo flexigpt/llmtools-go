@@ -10,11 +10,10 @@ import (
 )
 
 const (
-	hardFileReadBytes int64 = 32 * 1024 * 1024
+	hardFileReadBytes  int64 = 1 * 1024 * 1024 * 1024
+	hardFileWriteBytes int64 = 1 * 1024 * 1024 * 1024
 
-	hardFileWriteBytes int64 = 32 * 1024 * 1024
-
-	defaultListDirectoryMaxEntries = 1024
+	defaultListDirectoryMaxEntries = 8192
 	hardListDirectoryMaxEntries    = 64000
 
 	defaultSearchFilesMaxResults = 1024
@@ -24,7 +23,7 @@ const (
 
 	hardMIMESniffBytes int64 = 4096
 
-	hardWriteFileParentCreations = 16
+	hardWriteFileParentCreations = 32
 	hardTrashUniquePathAttempts  = 12
 )
 

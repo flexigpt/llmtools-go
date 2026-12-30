@@ -10,7 +10,7 @@ import (
 )
 
 const (
-	hardTextProcessingBytes int64 = 16 * 1024 * 1024
+	hardTextProcessingBytes int64 = 128 * 1024 * 1024
 
 	defaultReadTextRangeLineCount = 1000
 	hardReadTextRangeOutputLines  = 16000
@@ -19,7 +19,7 @@ const (
 	hardFindTextMaxMatches         = 500
 	hardFindTextTotalReturnedLines = 4000
 
-	hardUnifiedDiffBytes                   = 4 * 1024 * 1024
+	hardUnifiedDiffBytes                   = 16 * 1024 * 1024
 	hardUnifiedDiffFiles                   = 128
 	hardUnifiedDiffHunks                   = 2048
 	hardUnifiedDiffTargets                 = 256

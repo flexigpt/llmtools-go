@@ -92,7 +92,7 @@ func TestReadFile(t *testing.T) {
 		},
 	}
 
-	const hardFileReadBytes int64 = 32 * 1024 * 1024
+	const hardFileReadBytes int64 = 1 * 1024
 
 	for _, tc := range tests {
 		t.Run(tc.name, func(t *testing.T) {
