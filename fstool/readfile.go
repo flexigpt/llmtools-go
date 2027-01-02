@@ -54,9 +54,16 @@ var readFileTool = spec.Tool{
 	ModifiedAt: spec.SchemaStartTime,
 }
 
+// ReadFileArgs controls ReadFile.
 type ReadFileArgs struct {
-	Path     string `json:"path"`               // required
-	Encoding string `json:"encoding,omitempty"` // "text" (default) | "binary"
+	// Path is the path of the file to read.
+	Path string `json:"path"`
+
+	// Encoding selects the return mode. "text" reads UTF-8 text-like files and
+	// extracts PDF text. "binary" returns an image or file output with base64
+	// data instead of plain text. Keep this field as string so the transport
+	// does not coerce it through a Wails enum.
+	Encoding string `json:"encoding,omitempty"`
 }
 
 // readFile reads a file from disk and returns its contents.

@@ -86,12 +86,30 @@ const (
 	FetchEncodingBinary FetchURLEncoding = "binary"
 )
 
+// FetchURLArgs controls FetchURL.
 type FetchURLArgs struct {
-	URL        string `json:"url"`
-	Encoding   string `json:"encoding,omitempty"`
-	MaxLength  int    `json:"maxLength,omitempty"`
-	StartIndex int    `json:"startIndex,omitempty"`
-	Raw        bool   `json:"raw,omitempty"`
+	// URL is an absolute HTTP or HTTPS URL to fetch.
+	URL string `json:"url"`
+
+	// Encoding selects the return mode. "auto" returns text for HTML, text,
+	// and PDF responses, and image or file output for binary responses.
+	// "text" forces readable text. "binary" returns base64 image or file
+	// output. Keep this field as string so the transport does not coerce it
+	// through a Wails enum.
+	Encoding string `json:"encoding,omitempty"`
+
+	// MaxLength is the maximum number of text characters to return. It applies
+	// only to text output. The default is 5000 and valid values are 1 through
+	// 100000.
+	MaxLength int `json:"maxLength,omitempty"`
+
+	// StartIndex is the character index at which text output starts. Use the
+	// next index from a truncated result to continue. The default is 0.
+	StartIndex int `json:"startIndex,omitempty"`
+
+	// Raw returns decoded raw HTML or text instead of readable Markdown
+	// extraction. The default is false.
+	Raw bool `json:"raw,omitempty"`
 }
 
 func fetchURL(
